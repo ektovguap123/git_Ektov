@@ -1,0 +1,4 @@
+# Ignore all the files of journals and logs
+*.log
+# Ignore all compiled dynamic libraries of Windows library
+*.dll
